@@ -1,0 +1,314 @@
+body{
+     margin: 0;
+    padding: 0; 
+    border: none;
+}
+span{
+    color: rgb(37, 248, 227);
+}
+p{
+    font-size: 25px;
+    font-style: normal;
+    font-family: arial;
+    line-height: 45px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+.a{
+  color: white;
+  background-color: rgb(37, 248, 227);
+ 
+  width:30%;
+  height: 45px;
+  margin-bottom: 45px;
+  border-radius: 20px;
+
+  }
+
+.navbar{
+    display: flex;
+     margin: 25px; 
+    justify-content: space-between;
+    background-color: black;
+}
+ul{
+    display: flex;
+    margin-left: 25px; 
+    font-weight: 200px;
+    list-style: none;
+}
+li{
+    padding: 10px;
+     color: rgb(37, 248, 227);
+    list-style-type: none;
+   
+  
+}
+li:hover{
+   margin-right: 6px;
+}
+
+h2{
+  text-align: center;
+  color: rgb(37, 248, 227) ;
+  font-size: 35px;
+}
+h4{
+    text-align: center;
+    font-size: 12px;
+    color: white;
+    padding: 12px;
+    letter-spacing: 3px;
+
+}
+
+ .top1{
+     justify-content: space-around;
+    display: flex; 
+    margin-left: 10px;
+     
+}
+
+#Propos {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  justify-content: space-evenly;
+  background-color: rgb(184, 180, 180);
+}
+
+.btn1 {
+  display: inline-block;
+  background: turquoise;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  margin-bottom: 5px ;
+  
+}
+
+#Propos img {
+  width: 200px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#Propos p {
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+#Propos h2 {
+ margin-top: 35px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Section */
+#Projets {
+  text-align: center;
+  margin: 50px 0;
+}
+
+#Projets h2 {
+  color: turquoise;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* Conteneur des cartes */
+.projets-container {
+  /* display: grid;
+  grid-column: 3;
+  justify-content:space-between; */
+
+flex-wrap: wrap;   /* permet d'aller à la ligne sur petits écrans  */
+}
+
+/* Style des cartes */
+.card {
+    display: inline-block;
+    justify-content: space-around;
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+   margin: 30px; 
+    background-color: rgb(232, 231, 231);
+  
+}
+
+
+
+.card p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.card span {
+  display: block;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+/* Bouton */
+.btn {
+  display: inline-block;
+  background: turquoise;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #00b3b3;
+}
+
+
+
+
+
+ /* skills */
+    .skills_container{
+      row-gap: 2rem;
+     
+    }
+    .skills_subtitle{
+      font-size: 25px;
+      color: rgb(201, 199, 199);
+      margin-bottom: 20px;
+    }
+    .skills_data{
+      position: relative;
+      display: flex;
+      justify-content:space-between ;
+      margin:  54px;
+      margin-bottom: 20px;
+    }
+
+    .section-subtitle{
+      font-size: 40px;
+    }
+    .section-title{
+       font-size: 40px;
+    }
+
+    .skills_name{
+      text-transform: uppercase;
+    }
+    .skills_bar{
+      position: absolute;
+      margin-bottom: -15px;
+      bottom: .5rem;
+      height: .25rem;
+      background-color: rgb(18, 244, 221);
+    }
+    .skills_html{
+      width:50% ;
+    }
+     
+      .skills_js{
+      width:40% ;
+    }
+
+     .skills_php{
+      width:60% ;
+    }
+
+     
+     
+     .skills_css{
+      width:30% ;
+    }
+  
+
+  .input{
+    border: none;
+    width: 40%;
+    height: 30px;
+    margin-top: 15px;
+    margin-left: 30%;
+    align-items: center;
+    border-radius: 15px;
+
+  }
+
+
+  /* ===== Section contact ===== */
+#Contact {
+  background-color: #0d0d0d;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+#Contact h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+#Contact .highlight {
+  color: #00e0c6; /* turquoise */
+}
+
+#Contact form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.form-group input {
+  flex: 1;
+}
+
+#Contact input,
+#Contact textarea {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  font-size: 15px;
+  outline: none;
+}
+
+#Contact textarea {
+  resize: none;
+}
+
+.btn {
+  background-color: #00e0c6;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #00bfa6;
+}
+ li a{
+         border: none;
+  list-style-type: none;
+  color: #00e0c6;
+}
